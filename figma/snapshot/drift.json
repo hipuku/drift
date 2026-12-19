@@ -2504,7 +2504,7 @@
   "components": [
     {
       "name": "Badge",
-      "page": "-> Badge",
+      "page": "→ Badge",
       "type": "COMPONENT_SET",
       "inSet": false,
       "props": [
@@ -2527,7 +2527,7 @@
     },
     {
       "name": "Button",
-      "page": "-> Button",
+      "page": "→ Button",
       "type": "COMPONENT_SET",
       "inSet": false,
       "props": [
@@ -2550,7 +2550,7 @@
     },
     {
       "name": "Callout",
-      "page": "-> Callout",
+      "page": "→ Callout",
       "type": "COMPONENT_SET",
       "inSet": false,
       "props": [
@@ -2568,7 +2568,7 @@
     },
     {
       "name": "Text",
-      "page": "-> Text",
+      "page": "→ Text",
       "type": "COMPONENT_SET",
       "inSet": false,
       "props": [
@@ -2598,7 +2598,7 @@
     },
     {
       "name": "TextField",
-      "page": "-> TextField",
+      "page": "→ TextField",
       "type": "COMPONENT_SET",
       "inSet": false,
       "props": [
